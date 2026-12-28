@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Victim Contracts Mislead Exploit Detection in Decentralized Finance: code and data"
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+doi: 10.5281/zenodo.25718085
+repository-code: "https://github.com/jubayerpial/victim-contracts-defi"
+authors:
+  - family-names: Pial
+    given-names: Al Jubayer
+    affiliation: University of Technology Sydney
+    orcid: "https://orcid.org/0009-0000-0160-674X"
+  - family-names: Hassan
+    given-names: Md Arif
+    affiliation: University of Technology Sydney
+    orcid: "https://orcid.org/0000-0003-1658-3995"
+keywords:
+  - smart contract security
+  - DeFi exploits
+  - vulnerability detection
+  - label noise
+  - large language models
